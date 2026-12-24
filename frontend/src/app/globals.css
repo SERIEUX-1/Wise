@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 80% -10%, rgba(246, 196, 69, 0.16), transparent 50%),
+    radial-gradient(800px 400px at 0% 100%, rgba(61, 122, 90, 0.12), transparent 45%),
+    #0b1220;
+  color: #f3ead8;
+}
+
+::selection {
+  background: #e8b84a;
+  color: #0b1220;
+}
+
+.sun-ring {
+  box-shadow: 0 0 0 1px rgba(232, 184, 74, 0.35), 0 12px 40px rgba(0, 0, 0, 0.35);
+}

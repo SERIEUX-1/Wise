@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+dist/
+*.pyc
+__pycache__/
+.venv/
+venv/
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+.env
+.env.local
+*.log
+.DS_Store
